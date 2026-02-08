@@ -1,0 +1,21 @@
+JARVIS Core Language Model - Training Data
+
+This is a minimal text file for training the JARVIS-Core LLM from scratch.
+The model learns character-level patterns without any external tokenizers or ML frameworks.
+
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
+Repeat this text to create a longer dataset for training.
